@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Gracias, Fray Faiber</title>
+<meta name="description" content="Un regalo de despedida para Fray Faiber, de Camino de Asís.">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#452a1b">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2358331f'/%3E%3Cpath d='M6 8h20v5q-5-2-8 0v13h-4V13q-3-2-8 0z' fill='%23e0b46c'/%3E%3C/svg%3E">
+<link rel="preload" as="image" href="dibujo.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400;0,500;1,400&family=Alegreya+Sans:wght@400;500;700&family=Almendra:wght@400;700&family=Caveat:wght@600&display=swap">
+<link rel="stylesheet" href="estilos.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+
+<header class="portada" id="inicio">
+  <canvas id="polvo" aria-hidden="true"></canvas>
+  <nav aria-label="Secciones">
+    <a href="#carta">La carta</a>
+    <a href="#momentos">Momentos</a>
+    <a href="#mensajes">Mensajes</a>
+  </nav>
+  <figure class="dibujo">
+    <img src="dibujo.webp" width="1500" height="2000" alt="Dibujo de Fray Faiber sonriendo con su hábito franciscano y una mano en el pecho, mientras Jesús, hecho de luz, le pone la mano en el hombro.">
+    <svg viewBox="0 0 1500 2000" aria-hidden="true"><path pathLength="1" d="M365 950C330 890 285 850 262 790C232 720 222 690 228 620C234 530 245 480 275 415C315 335 370 285 440 240C520 190 610 150 715 148C830 150 960 180 1060 250C1130 300 1185 360 1215 440"/></svg>
+  </figure>
+  <div class="saludo">
+    <h1>Gracias, Fray&nbsp;Faiber</h1>
+    <p>Un regalo de despedida para quien fue el líder espiritual de Camino de Asís en 2026.</p>
+    <a class="boton" href="#carta">Hay una carta para usted</a>
+  </div>
+</header>
+
+<main>
+  <section class="carta" id="carta">
+    <div class="intro" id="intro-carta">
+      <h2>Una carta cerrada</h2>
+      <p>Toque el sello y escriba la contraseña para abrirla.</p>
+    </div>
+
+    <div class="mesa" id="mesa">
+      <div class="sobre" id="sobre">
+        <div class="fondo"></div>
+        <div class="papel"><span>Querido Fray Faiber</span><i></i><i></i><i></i></div>
+        <div class="bolsillo"><b></b><b></b><b></b></div>
+        <p class="para">Para Fray Faiber</p>
+        <div class="solapa"><span></span></div>
+        <button class="sello" id="sello" type="button" aria-label="Tocar el sello para escribir la contraseña" aria-controls="llave" aria-expanded="false">
+          <svg viewBox="0 0 100 100" aria-hidden="true">
+            <defs><path id="cera" d="M50 4C62 1 70 9 80 14C91 20 95 30 95 42C99 53 95 64 89 74C84 86 74 91 62 93C51 99 39 97 29 91C17 87 10 77 7 66C1 55 4 42 8 32C12 20 21 13 32 9C38 5 44 3 50 4Z"/>
+            <clipPath id="izq"><path d="M0 0H54L46 22L56 40L45 60L55 78L48 100H0Z"/></clipPath>
+            <clipPath id="der"><path d="M100 0H54L46 22L56 40L45 60L55 78L48 100H100Z"/></clipPath>
+            <g id="lacre"><use href="#cera" fill="#c8481f"/><circle cx="50" cy="50" r="34" fill="#b23b17"/><path d="M16 50a34 34 0 0 1 68 0" fill="none" stroke="#8f2c0f" stroke-width="3"/><path d="M16 50a34 34 0 0 0 68 0" fill="none" stroke="#e8703f" stroke-width="2"/><path d="M28 31H72V42Q61 37 55 42V72H45V42Q39 37 28 42Z" fill="#e57445"/><path d="M28 42Q39 37 45 42V72H55" fill="none" stroke="#8f2c0f" stroke-width="2"/></g></defs>
+            <g class="mitad i"><use href="#lacre" clip-path="url(#izq)"/></g>
+            <g class="mitad d"><use href="#lacre" clip-path="url(#der)"/></g>
+          </svg>
+        </button>
+      </div>
+
+      <form class="llave" id="llave" inert autocomplete="off">
+        <label for="clave">Contraseña</label>
+        <div class="campo">
+          <input id="clave" type="password" autocapitalize="none" autocorrect="off" spellcheck="false" autocomplete="off" required aria-describedby="aviso">
+          <button type="button" id="ver" aria-pressed="false">Mostrar</button>
+        </div>
+        <button class="boton" id="abrir" type="submit">Abrir la carta</button>
+        <p id="aviso" role="status"></p>
+      </form>
+    </div>
+
+    <article class="hoja" id="hoja" hidden tabindex="-1" aria-label="Carta para Fray Faiber">
+      <div id="texto"></div>
+      <button class="boton" id="guardar" type="button">Guardar la carta en el sobre</button>
+    </article>
+  </section>
+
+  <section class="momentos" id="momentos">
+    <div class="intro">
+      <h2>Lo que vivimos en 2026</h2>
+      <p>Toque cualquier foto para verla grande y leer lo que escribimos ese día.</p>
+    </div>
+    <div class="camino" id="camino"><div class="cordon" aria-hidden="true"><span></span></div></div>
+    <noscript><p>Active JavaScript para ver las fotos.</p></noscript>
+  </section>
+
+  <section class="mensajes" id="mensajes">
+    <div class="intro fila">
+      <div><h2>Mensajes del camino</h2><p>Santos, fiestas y palabras que compartimos con otros jóvenes.</p></div>
+      <div class="flechas"><button type="button" id="atras" aria-label="Mensajes anteriores">‹</button><button type="button" id="adelante" aria-label="Más mensajes">›</button></div>
+    </div>
+    <div class="tira" id="tira" tabindex="0" aria-label="Mensajes, se desplaza hacia los lados"></div>
+  </section>
+</main>
+
+<footer>
+  <h2>Paz y Bien, hermano</h2>
+  <p>Dibujo de Francesca. Fotos de <a href="https://www.instagram.com/camino_de_asis_sfa/" target="_blank" rel="noopener">@camino_de_asis_sfa</a>, con publicaciones compartidas de @sanfranciscobq, @fratersanfcobaq y @clarisasbaq.</p>
+  <a href="#inicio">Volver al dibujo</a>
+</footer>
+
+<dialog id="visor" aria-label="Foto ampliada">
+  <div class="marco">
+    <div class="foto"><img id="v-img" alt=""><button type="button" id="v-ant" aria-label="Foto anterior">‹</button><button type="button" id="v-sig" aria-label="Foto siguiente">›</button></div>
+    <div class="pie">
+      <h3 id="v-titulo"></h3><p class="fecha" id="v-fecha"></p><p id="v-texto"></p>
+      <a id="v-enlace" target="_blank" rel="noopener">Ver en Instagram</a>
+    </div>
+  </div>
+  <button type="button" id="v-cerrar" aria-label="Cerrar">×</button>
+</dialog>
+
+<script src="fotos.js"></script>
+<script src="carta.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
